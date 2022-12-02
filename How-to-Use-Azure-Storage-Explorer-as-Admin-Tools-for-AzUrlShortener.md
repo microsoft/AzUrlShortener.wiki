@@ -26,9 +26,11 @@ The *Add Entity* dialog window will open, You will need to fill it in order to c
 - **RowKey:** (Required) The short URL.
 - **Id:** Never set any value in this field, this is used by the system and URLs don’t need then.
 - **Clicks:** Don’t set any value in this field, it will be incremented automatically when your short URL is used.
-- **URL:** (Required) The original (aka long) URL.
+- **Url:** (Required) The original (aka long) URL.
 - **Title:** (Optional) This is for your convenience. Write something that helps you understand what the URL is from.
 - **Is Archived:** Since we create a new URL leaves that field empty.
+
+> Alternatively, you could only add the properties: Partition key, RowKey, and the Url redirect will still work.
 
 Once you are done, click on the **Insert** button. Congratulations, you have created a new URL, you can test it to be sure.
 
