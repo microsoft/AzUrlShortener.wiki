@@ -4,7 +4,7 @@ Of course, the beauty of a URL shortener is to have short link and this is done 
 
 [https://youtu.be/srZv8aj3ZP8](https://youtu.be/srZv8aj3ZP8)
 
-## 1- Assign a Domain to the Azure Function
+## Assign a Custom Domain to the Azure Function
 
 Let's start by Adding a domain to the App Service.
 
@@ -30,7 +30,7 @@ Once all that is enter. Click the validate button on the Azure portal. If you do
 
 When you have it gree you ready for the next step.
 
-## 2- Adding a certificate
+## Add a certificate (to support https)
 
 The custom domain has been added, we now first need to create a certificate before we can add the binding
 
@@ -60,7 +60,7 @@ Voila! You can now call your azURLShortener from your custom domain! ✔
 
 ![8_change_azFunctionUrl](https://user-images.githubusercontent.com/52791126/83810560-9c9dc500-a6b8-11ea-9c1c-da2d99f2a79f.png)
 
-## 3- Remove the www sub-domain
+## Remove the `www` sub-domain
 
 This next section is to "fake" a naked domain.
 
@@ -76,29 +76,25 @@ On cloudflare.com note the 2 nameservers' addresses. Go to the origin name provi
 
 Now let's create a rule that will redirect all the incoming traffic from the naked-domain to www.domain. On the option on the top, click the **Pages Rules** (B). Then Click the Button **Create Page Rule**
 
-![Rule1](https://user-images.githubusercontent.com/2404846/205321543-15dd0eaa-9dcd-4cb1-ad91-a4e9981e3534.png)
+![fc_EditRule](https://user-images.githubusercontent.com/2404846/205324702-2df12018-5275-4ecb-b181-bf6e951c70ca.png)
 
 In the field for **If the URL matches:** enter the naked-domain follow by `/*`. That will match everything coming from that URL
 
-For the **settings** select `Forwarding URL` and `301- Permanent Redirect`. Then the destination url should be `https://www.` with your domain and `/$1`.
+For the **settings** select `Forwarding URL` and `301- Permanent Redirect`. 
+
+Then the destination url should be `https://www.` with your domain and `/api/urlredirect/$1`.
+
+> Note: Because proxies aren't supported anymore in Azure Function v4 we need to specify the URL of the redirect function. In this case `/api/urlredirect/$1`.
 
 The URL shortener is now completely configured, and your users will be pleased. There is only one last step to make YOUR experience more enjoyable.
 
-
-## 4- Add A Page Rule for your Admin page (TinyBlazorAdmin)
-
-The TinyBlazorAdmin is the place to manage all your URLs. Create a new Page rule to redirect all calls to your domain and the prefix of your choice. ( ex: admin.07f.ca, manager.07f.ca, new.07f.ca, etc)
-
-
-
-## 5- Add the new Custom Domain to the Settings file
+## Add the new Custom Domain to the Settings file
 
 The last step is to update the `src\settings.json`. This is the setting file for the Azure Function. Add (or edit if already present) `customDomain` and set it to your new domain.
 
 ```
  "customDomain":"https://c5m.ca"
 ```
-
 
 Congratulations, you are all set!
 
