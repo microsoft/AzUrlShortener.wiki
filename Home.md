@@ -1,3 +1,6 @@
 Welcome to the AzUrlShortener wiki!
 
-Currently updating the documentation. It should be available here soon.
+- [Deployment with the Deploy to Azure button](https://github.com/FBoucher/AzUrlShortener/wiki/Deployment-with-the-Deploy-to-Azure-button)
+
+Currently updating the documentation. 
+More will be available here soon.
