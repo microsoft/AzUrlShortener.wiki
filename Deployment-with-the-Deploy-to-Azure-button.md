@@ -33,4 +33,15 @@ Once all the resources are created you will end up with:
 
 ![View of the Azure portal with all the resources deployed](https://user-images.githubusercontent.com/2404846/205054461-7bf0f851-5f59-474d-858e-ce0e50035c3e.png)
 
+## Validate the deployment
+
+Before adding a domain and a frontend, let's test if the redirect works. From the Azure Portal open the Azure Function. In the *Essentials* section, at the top of the Overview blade find the URL. In this example it's `https://urldemov376wcm.azurewebsites.net`
+
+![Azure Function blade](https://user-images.githubusercontent.com/2404846/205197424-c310bb80-1e22-4519-899f-2be6bd1ebf13.png)
+
+In your favorite browser enter that URL + `/api/urlredirect/test`. It will look like this `https://urldemov376wcm.azurewebsites.net/api/urlredirect/test`.
+
+It should redirect you to the *Default Url Redirect* web page you selected. In this case https://azure.microsoft.com.
+
+![urlRedirect-test](https://user-images.githubusercontent.com/2404846/205198204-09844bb5-c278-4fec-9828-e7fbea466dc4.gif)
 
