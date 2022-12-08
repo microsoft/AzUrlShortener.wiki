@@ -16,13 +16,13 @@ This will open the Azure Portal (portal.azure.com) in your subscription and crea
 
 - **Expire On and Owner Name**: Those value are for tags. They **won't affect** in any case, your deployment. I use it in another project ([AzSubscriptionCleaner](https://github.com/FBoucher/AzSubscriptionCleaner)) to clean my subscription; without this project, it's just information.
 
-Click the *Review + create* button to create the resources. You will have this agreement notification as you are creating Azure resource in your Azure subscription. Click the *Create* button.
+Click the *Review + create* button to create the resources. You will have this agreement notification as you are creating Azure resources in your Azure subscription. Click the *Create* button.
 
 ![Agreement notification.](https://user-images.githubusercontent.com/2404846/205052296-f089bc43-72f8-427e-9dd8-07cd4642fccb.png)
 
 ## Result
 
-Once all the resources are created you will end up with:
+Once all the resources are created you will end up with the following:
 
 - Azure Function: Where the code from the project will be copied.
 - Service Plan: Dynamic service plan (aka. [Consumption Plan](https://azure.microsoft.com/en-us/pricing/details/functions/?WT.mc_id=azurlshortener-github-frbouche)) to make sure you are only charged on a per-second granularity.
@@ -35,7 +35,9 @@ Once all the resources are created you will end up with:
 
 ## Validate the deployment
 
-Before adding a domain and a frontend, let's test if the redirect works. From the Azure Portal open the Azure Function. In the *Essentials* section, at the top of the Overview blade find the URL. In this example it's `https://urldemov376wcm.azurewebsites.net`
+> The tables in the Azure Storage will be created automatically, during the redirect, if they are not existing.
+
+Before adding a domain and a frontend, let's test if the redirect works. From the Azure Portal open the Azure Function. In the *Essentials* section, at the top of the Overview blade find the URL. In this example, it's `https://urldemov376wcm.azurewebsites.net`
 
 ![Azure Function blade](https://user-images.githubusercontent.com/2404846/205197424-c310bb80-1e22-4519-899f-2be6bd1ebf13.png)
 
@@ -44,4 +46,6 @@ In your favorite browser enter that URL + `/api/urlredirect/test`. It will look 
 It should redirect you to the *Default Url Redirect* web page you selected. In this case https://azure.microsoft.com.
 
 ![urlRedirect-test](https://user-images.githubusercontent.com/2404846/205198204-09844bb5-c278-4fec-9828-e7fbea466dc4.gif)
+
+
 
