@@ -48,4 +48,9 @@ It should redirect you to the *Default Url Redirect* web page you selected. In t
 ![urlRedirect-test](https://user-images.githubusercontent.com/2404846/205198204-09844bb5-c278-4fec-9828-e7fbea466dc4.gif)
 
 
+## What's Next?
+
+Now, you could decide to [Add a Custom Domain](https://github.com/FBoucher/AzUrlShortener/wiki/How-to-Add-a-Custom-Domain) or try it with the [Azure Storage Explorer as an admin tool](https://github.com/FBoucher/AzUrlShortener/wiki/How-to-Use-Azure-Storage-Explorer-as-Admin-Tools-for-AzUrlShortener).
+For the best experience, we suggest using the TinyBlazorAdmin website to manage your URLs. [Read the deployment steps of this project here](https://github.com/FBoucher/TinyBlazorAdmin/wiki/Deployment).
+
 
