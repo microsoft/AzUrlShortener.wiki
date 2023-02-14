@@ -1,6 +1,6 @@
 ## Deployment
 
-If you want to use [TinyBlazorAdmin](./src/Cloud5mins.ShortenerTools.TinyBlazorAdmin/README.md) a static website for management, you must first [follow the steps for TinyBlazorAdmin](https://github.com/microsoft/AzUrlShortener/wiki/TinyBlazorAdmin-Deployment
+If you want to use [TinyBlazorAdmin](./src/Cloud5mins.ShortenerTools.TinyBlazorAdmin/README.md) a static website for management, you must first [follow the steps for TinyBlazorAdmin](https://github.com/microsoft/AzUrlShortener/wiki/TinyBlazorAdmin-Deployment)
 
 To deploy the AzUrlShortener resources in your subscription click on the following button.
 
