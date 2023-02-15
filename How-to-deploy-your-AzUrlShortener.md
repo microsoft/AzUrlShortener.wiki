@@ -13,7 +13,7 @@ This will open the Azure Portal (portal.azure.com) in your subscription and crea
 - **Resource group**: Logical group where your resources will be created.
 - **Region**: Select a location (usually closest to your users)
 - **Base Name**: This is how you would like to name your resources. Because some names need to be globally unique, the deployment will generate a suffix and append it to the end of your Base name.
-- **Existing SWA Name**: If you are using [TinyBlazorAdmin](./src/Cloud5mins.ShortenerTools.TinyBlazorAdmin/README.md), this is the name of the **already deployed** TinyBlazorAdmin static web app. If you don't want to use this UI, keep the default: "SKIP-THIS-RESOURCE".
+- **Existing SWA Name**: If you are using [TinyBlazorAdmin](https://github.com/microsoft/AzUrlShortener/blob/main/src/Cloud5mins.ShortenerTools.TinyBlazorAdmin/README.md), this is the name of the **already deployed** TinyBlazorAdmin static web app. If you don't want to use this UI, keep the default: "SKIP-THIS-RESOURCE".
 - **Default Redirect Url**: Default URL used when the short URL passed by the user is not found.
 - **GitHub URL and Branch**: Keep the default if you when to deploy from Microsoft's main repo. 
 - **Expire On and Owner Name**: Those values are for tags. They **won't affect** your deployment. I use it in another project ([AzSubscriptionCleaner](https://github.com/FBoucher/AzSubscriptionCleaner)) to clean my subscription; without this project, it's just informational.
