@@ -21,6 +21,8 @@ After a few seconds, you should now be in your version of the TinyBlazorAdmin pr
 There are many ways you could run Tiny Blazor Admin website. In this deployment, we will use the new [Azure Static Web App (SWA)](https://azure.microsoft.com/en-ca/services/app-service/static/?WT.mc_id=tinyblazoradmin-github-frbouche). 
 
 Open Azure portal (portal.azure.com), open the **resource group** where you created the backend (ex: streamDemo is our case). Click the "**+**" and search **Static Web App**, and click the *Create* button. 
+* Be sure to choose Standard plan type since the API is bring-your-own (see [SWA Plans](https://learn.microsoft.com/en-us/azure/static-web-apps/plans) for more info). 
+* Also be sure to choose your GitHub account - one you have write permissions on.
 
 ![Creating swa](https://github.com/microsoft/AzUrlShortener/raw/main/Media/TBA-CreateSWA.png)
 
@@ -33,11 +35,14 @@ Select your organization, repository and branch (ex: main).
 
 ![Creating swa part 3](https://github.com/microsoft/AzUrlShortener/raw/main/Media/TBA-BuildDetails.png)
 
-Select **Blazor** as your *Build Presets*. The *App location* needs to be the location of the project file; in our case `./src/Cloud5mins.ShortenerTools.TinyBlazorAdmin`.  The Api should be left blank - that will be deployed as part of the [AzUrlShortener deploy](https://github.com/microsoft/AzUrlShortener/wiki/How-to-deploy-your-AzUrlShortener). The *App artifact location* should be left as wwwroot. 
+Select **Blazor** as your *Build Presets*. 
+* The *App location* needs to be the location of the project file; in our case `./src/Cloud5mins.ShortenerTools.TinyBlazorAdmin`.  
+* The *Api location* should be left blank - that will be deployed as part of the [AzUrlShortener deploy](https://github.com/microsoft/AzUrlShortener/wiki/How-to-deploy-your-AzUrlShortener). 
+* The *Output location* should be left as wwwroot. 
 
-Once it's all filled, click the Review, and create button. 
+Once it's all filled, click the *Review + create* button and the *Create* button on the following page.
 
-This will create a continuous integration continuous deployment (CI-CD) on in your GitHub repository. You can see it in the tab **Actions**
+This will create a continuous integration continuous deployment (CI-CD) on in your GitHub repository. You can see it in the **Actions** tab.
 
 ![Github Action](https://github.com/microsoft/AzUrlShortener/raw/main/Media/TBA-CICD.png)
 
