@@ -24,7 +24,7 @@ Click the *Review + create* button to create the resources. You will have this a
 
 ## Result
 
-Once all the resources are created you will end up with the following:
+The resources will be created quickly, but the Azure Function App code deploy will take a few minutes. Once you receive the *Deployment Complete* message, you will end up with the following:
 
 - Azure Function App (ending in `-fa`): This is the API that will serve the data and perform the redirection.
 - App Service Plan (ending in `-asp`): Dynamic service plan (a.k.a. [Consumption Plan](https://azure.microsoft.com/en-us/pricing/details/functions)) to make sure you are only charged on a per-second granularity.
@@ -38,7 +38,7 @@ Once all the resources are created you will end up with the following:
 
 > The tables in the Azure Storage will be created automatically, if they do not already exist.
 
-Before adding a domain and a frontend, let's test if the redirect works. From the Azure Portal open the Azure Function. In the *Essentials* section, at the top of the Overview blade find the URL. In this example, it's `https://shortenertool-be5cq-fa.azurewebsites.net`
+Before adding a domain and testing the frontend, let's test if the redirect works. From the Azure Portal open the Azure Function. In the *Essentials* section, at the top of the Overview blade find the URL. In this example, it's `https://shortenertool-be5cq-fa.azurewebsites.net`
 
 ![Azure Function blade](https://github.com/microsoft/AzUrlShortener/blob/main/Media/UrlShortener-API-URL.png)
 
