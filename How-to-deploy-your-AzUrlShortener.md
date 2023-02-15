@@ -51,6 +51,7 @@ It should redirect you to the *Default Url Redirect* web page you selected. In t
 
 ## Next Steps
 
+- [Security Considerations](https://github.com/microsoft/AzUrlShortener/wiki/Security-Considerations)
 - [Add a Custom Domain](https://github.com/microsoft/AzUrlShortener/wiki/How-to-Add-a-Custom-Domain) 
 - [How to Use Azure Storage Explorer as Admin Tools for AzUrlShortener](https://github.com/microsoft/AzUrlShortener/wiki/How-to-Use-Azure-Storage-Explorer-as-Admin-Tools-for-AzUrlShortener)
 
