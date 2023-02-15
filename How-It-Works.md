@@ -33,6 +33,5 @@ The ClickStats table get a new entry at every call of the Azure Function **UrlRe
 
 The UrlDetails table has the information about all the URLs created. The Vanity, URL, and number of clicks.
 
-
-
-
+# Security Considerations
+Review [Security Considerations](https://github.com/microsoft/AzUrlShortener/wiki/Security-Considerations) and choose and implement an appropriate authorization approach.
