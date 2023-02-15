@@ -10,4 +10,4 @@ Navigate to the Azure portal (azure.portal.com) and select the Azure Function in
 
 From the left panel, click on the **Deployment Center** (1), then the **Sync** button(2). This will start a synchronization between GitHub and the App Service (aka Azure Function) local Git. 
 
-![AzFunctionGitSync](https://user-images.githubusercontent.com/2404846/205330658-4c1c94c6-58f2-47f8-ac92-d8e4243f84a5.png)
+![AzFunctionGitSync](https://github.com/microsoft/AzUrlShortener/raw/main/Media/UpdateUpgrade.png)
