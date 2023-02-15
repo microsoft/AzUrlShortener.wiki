@@ -68,7 +68,7 @@ Voila! You can now call your azURLShortener from your secured custom domain! ✔
 
 Now that the certificate is bound you should be able to call the same URL as before but using HTTPS.
 
-In a browser type: `HTTPS://www.[yourDomainName]/api/urlredirect/{vanity}`. As an example, a complete URL would look like this: https://www.07f.ca/api/urlredirect/test2
+In a browser type: `HTTPS://www.[yourDomainName]/{vanity}`. As an example, a complete URL would look like this: https://www.07f.ca/test2
 
 The URL shortener is now completely configured, and your users will be pleased. There is only one last step to make YOUR experience more enjoyable.
 
