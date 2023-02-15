@@ -66,10 +66,7 @@ From the [portal](https://portal.azure.com/), open your static web app and selec
 
 This will create an invite that you can share with the recipient. Once the invite is accepted, the name should be visible in the list.
 
-
-## Try it!
-
-Voila, the deployment is now completed. You can test it by creating a new short URL using the admin SWA. 
+Be sure to wait for deployment to finish (the GitHub action completing), then follow next steps to deploy the backend.
 
 ## Next Steps
 
