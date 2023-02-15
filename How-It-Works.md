@@ -2,11 +2,11 @@
 
 The backend is using Azure Functions and Azure Table Storable this page will explains how they work together in this tool.
 
-![Global Diagram](https://user-images.githubusercontent.com/2404846/210427934-696e5825-9217-4e6c-8455-00360799f61e.png)
+![Global Diagram](https://github.com/microsoft/AzUrlShortener/raw/main/Media/HowItWorks-Diagram.png)
 
 ## Azure Functions
 
-Azure Functions were the perfect match for this project because when you use a dynamic plan you are charged only when the function is running. In our case, it's only a few seconds at the time. To know more read [Azure Function Pricing](https://azure.microsoft.com/en-us/pricing/details/functions/?WT.mc_id=azurlshortener-github-frbouch)
+Azure Functions were the perfect match for this project because when you use a dynamic plan you are charged only when the function is running. In our case, it's only a few seconds at the time. To know more read [Azure Function Pricing](https://azure.microsoft.com/en-us/pricing/details/functions/)
 
 ### Function: UrlRedirect
 
@@ -18,9 +18,9 @@ Every time the Azure Function is called it will increment the click count and sa
 
 ## Azure Table Storage
 
-The [Azure table storage](https://docs.microsoft.com/en-us/azure/storage/tables/?WT.mc_id=azurlShortener-github-frbouche) are the data store in this project. They are a very convenient service to keep structured NoSQL data in the cloud. They are also typically lower in cost than traditional SQL for similar volumes of data.
+The [Azure table storage](https://docs.microsoft.com/en-us/azure/storage/tables/) are the data store in this project. They are a very convenient service to keep structured NoSQL data in the cloud. They are also typically lower in cost than traditional SQL for similar volumes of data.
 
-You can explore the Azure Table storage from Azure portal or using the [Azure Storage Explorer](https://docs.microsoft.com/en-us/azure/vs-azure-tools-storage-manage-with-storage-explorer?tabs=windows#overview?WT.mc_id=azurlShortener-github-frbouche) it's a nice free tool that is available on all platforms (MacOS, Linux, Windows).
+You can explore the Azure Table storage from Azure portal or using the [Azure Storage Explorer](https://docs.microsoft.com/en-us/azure/vs-azure-tools-storage-manage-with-storage-explorer?tabs=windows#overview) it's a nice free tool that is available on all platforms (MacOS, Linux, Windows).
 
 There are two tables that will be automatically created at the first call.
 
