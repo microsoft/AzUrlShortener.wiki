@@ -36,7 +36,7 @@ When you have it green, you are ready for the next step.
 
 We now have a `www` domain mapped to the Azure function. At this state, only HTTP is configured. To try it, make sure you have at least one short URL created (learn how to create one [here](https://github.com/microsoft/AzUrlShortener/wiki/How-to-Use-Azure-Storage-Explorer-as-Admin-Tools-for-AzUrlShortener)). 
 
-In a browser type: `HTTP://www.[yourDomainName]/{vanity}`. As an example, a complete URL would look like this: http://www.07f.ca/api/urlredirect/test2
+In a browser type: `HTTP://www.[yourDomainName]/{vanity}`. As an example, a complete URL would look like this: http://www.07f.ca/test2
 
 ## Add a certificate (to support https)
 
