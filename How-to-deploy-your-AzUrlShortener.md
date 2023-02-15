@@ -1,6 +1,6 @@
 ## Deployment
 
-If you want to use [TinyBlazorAdmin](./src/Cloud5mins.ShortenerTools.TinyBlazorAdmin/README.md) a static website for management, you must first [follow the steps for TinyBlazorAdmin](https://github.com/microsoft/AzUrlShortener/wiki/TinyBlazorAdmin-Deployment)
+If you want to use [TinyBlazorAdmin](./src/Cloud5mins.ShortenerTools.TinyBlazorAdmin/README.md) a static website for management, you must first [follow the steps for TinyBlazorAdmin](https://github.com/microsoft/AzUrlShortener/wiki/How-to-deploy-TinyBlazorAdmin)
 
 To deploy the AzUrlShortener resources in your subscription click on the following button.
 
@@ -8,7 +8,7 @@ To deploy the AzUrlShortener resources in your subscription click on the followi
 
 This will open the Azure Portal (portal.azure.com) in your subscription and create the required resources.
 
-![Custom deployment form from the Azure portal](https://github.com/microsoft/AzUrlShortener/blob/main/Media/UrlShortener-CustomDeployment.png|alt=Azure Custom Deployment UI)
+![Custom deployment form from the Azure portal](https://github.com/microsoft/AzUrlShortener/raw/main/Media/UrlShortener-CustomDeployment.png)
 
 - **Resource group**: Logical group where your resources will be created.
 - **Region**: Select a location (usually closest to your users)
@@ -20,7 +20,7 @@ This will open the Azure Portal (portal.azure.com) in your subscription and crea
 
 Click the *Review + create* button to create the resources. You will have this agreement notification as you are creating Azure resources in your Azure subscription. Click the *Create* button.
 
-![Agreement notification.](https://github.com/microsoft/AzUrlShortener/blob/main/Media/AgreeToTerms.png|alt=Agreement to terms)
+![Agreement notification.](https://github.com/microsoft/AzUrlShortener/blob/main/Media/AgreeToTerms.png)
 
 ## Result
 
@@ -32,7 +32,7 @@ Once all the resources are created you will end up with the following:
 - A storage account (ending in `sa`): Stores data for the azure function itself and the [Azure Table storage](https://azure.microsoft.com/en-us/services/storage/tables) containing the URL data.
 - A static web app: **If previously deployed**, this is the UI to manage the URL data.
 
-![View of the Azure portal with all the resources deployed](https://github.com/microsoft/AzUrlShortener/blob/main/Media/UrlShortener-DeployedResources.png|alt=Azure portal view with all resources deployed)
+![View of the Azure portal with all the resources deployed](https://github.com/microsoft/AzUrlShortener/blob/main/Media/UrlShortener-DeployedResources.png)
 
 ## Validate the deployment
 
@@ -40,13 +40,13 @@ Once all the resources are created you will end up with the following:
 
 Before adding a domain and a frontend, let's test if the redirect works. From the Azure Portal open the Azure Function. In the *Essentials* section, at the top of the Overview blade find the URL. In this example, it's `https://shortenertool-be5cq-fa.azurewebsites.net`
 
-![Azure Function blade](https://github.com/microsoft/AzUrlShortener/blob/main/Media/UrlShortener-API-URL.png|alt=Azure Function App URL)
+![Azure Function blade](https://github.com/microsoft/AzUrlShortener/blob/main/Media/UrlShortener-API-URL.png)
 
 In your favorite browser enter that URL + `/test`. It will look like this `https://shortenertool-be5cq-fa.azurewebsites.net/test`.
 
 It should redirect you to the *Default Url Redirect* web page you selected. In this case https://azure.microsoft.com.
 
-![urlRedirect-test](https://github.com/microsoft/AzUrlShortener/blob/main/Media/UrlRedirection.gif|alt=Automated gif showing browser redirection)
+![urlRedirect-test](https://github.com/microsoft/AzUrlShortener/blob/main/Media/UrlRedirection.gif)
 
 
 ## Next Steps
