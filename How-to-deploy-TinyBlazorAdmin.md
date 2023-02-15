@@ -8,7 +8,7 @@
 
 Provide a name. It can be anything, it just needs to be unique in your account (you can keep TinyBlazorAdmin if you want). Add a description it you want and click the button **Create repository from template**. 
 
-![Give it a name description and click Create](https://github.com/microsoft/AzUrlShortener/raw/main/Media/TBA-CreateNewRepo.png|)
+![Give it a name description and click Create](https://github.com/microsoft/AzUrlShortener/raw/main/Media/TBA-CreateNewRepo.png)
 
 After a few seconds, you should now be in your version of the TinyBlazorAdmin project. If you need more detail have a look to this GitHub doc: [Fork a repo](https://docs.github.com/en/free-pro-team@latest/github/getting-started-with-github/fork-a-repo).
 
@@ -19,7 +19,7 @@ After a few seconds, you should now be in your version of the TinyBlazorAdmin pr
 
 ## Deploy AzUrlShortener (the Backend)
 
-This project is a frontend for [Azure Url Shortener](https://github.com/microsoft/AzUrlShortener). If it's not already done you will need to deploy this project in your Azure subscription. 
+This project is a frontend for [Azure Url Shortener](https://github.com/microsoft/AzUrlShortener). You will need to deploy this project next in your Azure subscription. See [How to deploy your AzUrlShortener](https://github.com/microsoft/AzUrlShortener/wiki/How-to-deploy-your-AzUrlShortener).
 
 ## Deploy TinyBlazorAdmin
 
@@ -38,7 +38,7 @@ Select your organization, repository and branch (ex: main).
 
 ![Creating swa part 3](https://github.com/microsoft/AzUrlShortener/raw/main/Media/TBA-BuildDetails.png)
 
-Select **Blazor** as your *Build Presets*. The *App location* needs to be the location of the project file; in our case `src/admin`.  The Api is in the `src/api`. The *App artifact location* can be left to wwwroot. 
+Select **Blazor** as your *Build Presets*. The *App location* needs to be the location of the project file; in our case `./src/Cloud5mins.ShortenerTools.TinyBlazorAdmin`.  The Api should be left blank - that will be deployed as part of the [AzUrlShortener deploy](https://github.com/microsoft/AzUrlShortener/wiki/How-to-deploy-your-AzUrlShortener). The *App artifact location* should be left as wwwroot. 
 
 Once it's all filled, click the Review, and create button. 
 
