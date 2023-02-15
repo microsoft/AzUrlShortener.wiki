@@ -16,11 +16,6 @@ After a few seconds, you should now be in your version of the TinyBlazorAdmin pr
 >
 >![This should be YOUR repo](https://github.com/microsoft/AzUrlShortener/raw/main/Media/TBA-YourRepo.png)
 
-
-## Deploy AzUrlShortener (the Backend)
-
-This project is a frontend for [Azure Url Shortener](https://github.com/microsoft/AzUrlShortener). You will need to deploy this project next in your Azure subscription. See [How to deploy your AzUrlShortener](https://github.com/microsoft/AzUrlShortener/wiki/How-to-deploy-your-AzUrlShortener).
-
 ## Deploy TinyBlazorAdmin
 
 There are many ways you could run Tiny Blazor Admin website. In this deployment, we will use the new [Azure Static Web App (SWA)](https://azure.microsoft.com/en-ca/services/app-service/static/?WT.mc_id=tinyblazoradmin-github-frbouche). 
@@ -71,3 +66,6 @@ This will create an invite that you can share with the recipient. Once the invit
 
 Voila, the deployment is now completed. You can test it by creating a new short URL using the admin SWA. 
 
+## Next Steps
+
+- [Deploy AzUrlShortener backend](https://github.com/microsoft/AzUrlShortener/wiki/How-to-deploy-your-AzUrlShortener)
