@@ -1,6 +1,6 @@
 ## Deployment
 
-If you want to use [TinyBlazorAdmin](./src/Cloud5mins.ShortenerTools.TinyBlazorAdmin/README.md) a static website for management, you must first [follow the steps for TinyBlazorAdmin](https://github.com/microsoft/AzUrlShortener/wiki/How-to-deploy-TinyBlazorAdmin)
+If you want to use [TinyBlazorAdmin](https://github.com/microsoft/AzUrlShortener/tree/main/src/Cloud5mins.ShortenerTools.TinyBlazorAdmin) a static website for management, you must first [follow the steps for TinyBlazorAdmin](https://github.com/microsoft/AzUrlShortener/wiki/How-to-deploy-TinyBlazorAdmin). Once the TinyBlazorAdmin is deployed you can continue here. The TinyBlazorAdmin is optional.
 
 To deploy the AzUrlShortener resources in your subscription click on the following button.
 
@@ -8,9 +8,9 @@ To deploy the AzUrlShortener resources in your subscription click on the followi
 
 This will open the Azure Portal (portal.azure.com) in your subscription and create the required resources.
 
-![Custom deployment form from the Azure portal](https://github.com/microsoft/AzUrlShortener/raw/main/Media/UrlShortener-CustomDeployment.png)
+![Custom deployment form from the Azure portal](https://github.com/microsoft/AzUrlShortener/assets/2404846/4655e945-281b-4f4b-8b1f-97f531e528d1)
 
-- **Resource group**: Logical group where your resources will be created.
+- **Resource group**: Logical group where your resources will be created. IF deploy with the TinyBlazorAdmin use the same.
 - **Region**: Select a location (usually closest to your users)
 - **Base Name**: This is how you would like to name your resources. Because some names need to be globally unique, the deployment will generate a suffix and append it to the end of your Base name.
 - **Existing SWA Name**: If you are using [TinyBlazorAdmin](https://github.com/microsoft/AzUrlShortener/blob/main/src/Cloud5mins.ShortenerTools.TinyBlazorAdmin/README.md), this is the name of the **already deployed** TinyBlazorAdmin static web app. If you don't want to use this UI, keep the default: "SKIP-THIS-RESOURCE".
