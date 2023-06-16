@@ -1,26 +1,27 @@
 ## First thing first
 
-### 👉 **Copy this repository** into your own account
+### 👉 **Fork this repository** into your own account
 
-> To Copy a GitHub repository click on the use this template button on the top right of the screen.
+> To Fork GitHub repository click on the Fork button on the top right of the screen.
 
-![Click on the button Use this template](https://github.com/microsoft/AzUrlShortener/raw/main/Media/TBA-UseThisTemplate.png)
+![Click on the button Fork](https://github.com/microsoft/AzUrlShortener/assets/2404846/63dfbd6f-2d6c-4598-b018-1b23fc84c5d7)
 
-Provide a name. It can be anything, it just needs to be unique in your account (you can keep TinyBlazorAdmin if you want). Add a description it you want and click the button **Create repository from template**. 
+Provide a name. It can be anything, it just needs to be unique in your account (you can keep AzUrlShortener if you want). Add a description it you want and click the button **Create repository from template**. 
 
-![Give it a name description and click Create](https://github.com/microsoft/AzUrlShortener/raw/main/Media/TBA-CreateNewRepo.png)
+![Give it a name description and click Create](https://github.com/microsoft/AzUrlShortener/assets/2404846/2a96809e-ac55-40f1-bc56-9b2242afb770)
 
-After a few seconds, you should now be in your version of the TinyBlazorAdmin project. If you need more detail have a look to this GitHub doc: [Fork a repo](https://docs.github.com/en/free-pro-team@latest/github/getting-started-with-github/fork-a-repo).
+After a few seconds, you should now be in your version of the AzUrlShortener project. If you need more detail have a look to this GitHub doc: [Fork a repo](https://docs.github.com/en/free-pro-team@latest/github/getting-started-with-github/fork-a-repo).
 
 > Make sure you are currently in YOUR GitHub repository.
 >
->![This should be YOUR repo](https://github.com/microsoft/AzUrlShortener/raw/main/Media/TBA-YourRepo.png)
+>![This should be YOUR repo]()
+
 
 ## Deploy TinyBlazorAdmin
 
 There are many ways you could run Tiny Blazor Admin website. In this deployment, we will use the new [Azure Static Web App (SWA)](https://azure.microsoft.com/en-ca/services/app-service/static/?WT.mc_id=tinyblazoradmin-github-frbouche). 
 
-Open Azure portal (portal.azure.com), open the **resource group** where you created the backend (ex: streamDemo is our case). Click the "**+**" and search **Static Web App**, and click the *Create* button. 
+Open Azure portal (portal.azure.com), create a new **resource group** and note its name you  will need it to deploy the backend (ex: streamDemo is our case). Click the "**+**" and search **Static Web App**, and click the *Create* button. 
 * Be sure to choose Standard plan type since the API is bring-your-own (see [SWA Plans](https://learn.microsoft.com/en-us/azure/static-web-apps/plans) for more info). 
 * Also be sure to choose your GitHub account - one you have write permissions on.
 
@@ -37,7 +38,7 @@ Select your organization, repository and branch (ex: main).
 
 Select **Blazor** as your *Build Presets*. 
 * The *App location* needs to be the location of the project file; in our case `./src/Cloud5mins.ShortenerTools.TinyBlazorAdmin`.  
-* The *Api location* should be left blank - that will be deployed as part of the [AzUrlShortener deploy](https://github.com/microsoft/AzUrlShortener/wiki/How-to-deploy-your-AzUrlShortener). 
+* The *Api location* should be left blank (delete any text that is there by default) - that will be deployed as part of the [AzUrlShortener deploy](https://github.com/microsoft/AzUrlShortener/wiki/How-to-deploy-your-AzUrlShortener). 
 * The *Output location* should be left as wwwroot. 
 
 Once it's all filled, click the *Review + create* button and the *Create* button on the following page.
