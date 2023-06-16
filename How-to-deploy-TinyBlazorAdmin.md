@@ -14,7 +14,7 @@ After a few seconds, you should now be in your version of the AzUrlShortener pro
 
 > Make sure you are currently in YOUR GitHub repository.
 >
->![This should be YOUR repo]()
+>![This should be YOUR repo](https://github.com/microsoft/AzUrlShortener/assets/2404846/bc14b109-5174-40d6-bb58-2cec2e429a81)
 
 
 ## Deploy TinyBlazorAdmin
