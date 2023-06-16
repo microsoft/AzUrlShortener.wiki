@@ -25,12 +25,11 @@ Open Azure portal (portal.azure.com), create a new **resource group** and note i
 * Be sure to choose Standard plan type since the API is bring-your-own (see [SWA Plans](https://learn.microsoft.com/en-us/azure/static-web-apps/plans) for more info). 
 * Also be sure to choose your GitHub account - one you have write permissions on.
 
-![Creating swa](https://github.com/microsoft/AzUrlShortener/raw/main/Media/TBA-CreateSWA.png)
-
+![Creating swa](https://github.com/microsoft/AzUrlShortener/assets/2404846/d859dda0-9822-415c-8a6f-97c23a813a0f)
 
 > Note: You will need to **Authorize Azure Static Web Apps**, to have access to _your_ GitHub repository (the one created when you forked the project). This is required because SWA uses GitHub Action to deploy.
 
-![Creating swa part 2](https://github.com/microsoft/AzUrlShortener/raw/main/Media/TBA-SourceControlDetails.png)
+![Creating swa part 2](https://github.com/microsoft/AzUrlShortener/assets/2404846/2c10d2ba-8944-4775-be86-1cb1ae59ec1b)
 
 Select your organization, repository and branch (ex: main).
 
@@ -45,7 +44,7 @@ Once it's all filled, click the *Review + create* button and the *Create* button
 
 This will create a continuous integration continuous deployment (CI-CD) on in your GitHub repository. You can see it in the **Actions** tab.
 
-![Github Action](https://github.com/microsoft/AzUrlShortener/raw/main/Media/TBA-CICD.png)
+![Github Action](https://github.com/microsoft/AzUrlShortener/assets/2404846/a5af5bc7-90ee-41a7-80e3-f8c1dec5dd86)
 
 It will take a few minutes to get deployed. When finished successfully, you will see a little green circle with a check mark in it.
 
