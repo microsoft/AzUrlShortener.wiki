@@ -1,3 +1,6 @@
+> ⚠️ Documentation is moving ⚠️ <br/>
+> With v4, documentation is moving into the main repo see the [faq](https://github.com/microsoft/AzUrlShortener/blob/main/doc/faq.md) to get started, or the [Discussion](https://github.com/microsoft/AzUrlShortener/discussions) tab.  
+
 ## Security Responsibilities
 This is open-source software and delivered as a Proof-of-concept. Please consider which security approaches is appropriate for your use case.
 
