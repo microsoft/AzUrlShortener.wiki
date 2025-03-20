@@ -1,3 +1,6 @@
+> ⚠️ Deprecated ⚠️ <br/>
+> With v4, documentation is moving into the main repo see the [faq](https://github.com/microsoft/AzUrlShortener/blob/main/doc/faq.md) to get started, or the [Discussion](https://github.com/microsoft/AzUrlShortener/discussions) tab.  
+
 ## Deployment
 
 If you want to use [TinyBlazorAdmin](https://github.com/microsoft/AzUrlShortener/tree/main/src/Cloud5mins.ShortenerTools.TinyBlazorAdmin) a static website for management, you must first [follow the steps for TinyBlazorAdmin](https://github.com/microsoft/AzUrlShortener/wiki/How-to-deploy-TinyBlazorAdmin). Once the TinyBlazorAdmin is deployed you can continue here. The TinyBlazorAdmin is optional.
