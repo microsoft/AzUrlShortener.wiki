@@ -1,3 +1,6 @@
+> ⚠️ Deprecated ⚠️ <br/>
+> With v4, documentation is moving into the main repo see the [faq](https://github.com/microsoft/AzUrlShortener/blob/main/doc/faq.md) to get started, or the [Discussion](https://github.com/microsoft/AzUrlShortener/discussions) tab.  
+
 ## First thing first
 
 ### 👉 **Fork this repository** into your own account
