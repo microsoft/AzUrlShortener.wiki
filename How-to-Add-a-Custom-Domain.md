@@ -1,3 +1,6 @@
+> ⚠️ Deprecated ⚠️ <br/>
+> With v4, documentation is moving into the main repo see the [faq](https://github.com/microsoft/AzUrlShortener/blob/main/doc/faq.md) to get started, or the [Discussion](https://github.com/microsoft/AzUrlShortener/discussions) tab.  
+
 Of course, the beauty of a URL shortener is to have short links and this is done best by a naked domain (ex: 07f.ca). To realize this you would need to buy an expensive certificate with a wild card, and this doesn't fit in with the goals of this project. 
 
 We will achieve it nevertheless by having a secure `www` domain and doing a dynamic forward from a naked domain to www. (ex: 07f.ca to www.07f.ca)
